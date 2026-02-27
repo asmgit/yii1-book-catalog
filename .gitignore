@@ -1,0 +1,5 @@
+vendor/
+protected/runtime/
+assets/
+.DS_Store
+
